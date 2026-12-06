@@ -1,0 +1,35 @@
+{
+  "coding environment": {
+    "apps": [
+      "vscode",
+      "chrome",
+      "terminal"
+    ],
+    "dirs": [
+      "C:\\Users\\mouni\\Documents\\MANTIS_AI"
+    ],
+    "urls": [
+      "https://github.com"
+    ]
+  },
+  "study": {
+    "apps": [
+      "chrome",
+      "notepad"
+    ],
+    "dirs": [
+      "C:\\Users\\mouni\\Documents"
+    ],
+    "urls": [
+      "https://www.wikipedia.org"
+    ]
+  },
+  "demo": {
+    "apps": [
+      "notepad"
+    ],
+    "dirs": [],
+    "urls": []
+  },
+  "_last_used": "coding environment"
+}

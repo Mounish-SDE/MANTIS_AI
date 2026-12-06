@@ -1,0 +1,11 @@
+﻿venv/
+__pycache__/
+*.pyc
+speech_cache/
+mantis_crash.log
+mantis_security_audit.log
+mantis_installed_apps.json
+config.py
+.env
+credentials.json
+token.json
